@@ -1,0 +1,7 @@
+id,concept,difficulty,prerequisites,est_hours
+0,Python Basics,1,None,10
+1,Data Structures,2,Python Basics,15
+2,OOP,2,Python Basics,12
+3,Statistics,3,Python Basics,18
+4,Machine Learning,4,"Data Structures, Statistics",25
+5,Deep Learning,5,"OOP, Machine Learning",30

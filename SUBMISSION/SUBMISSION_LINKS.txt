@@ -1,0 +1,29 @@
+RDMU FINAL EXAM — TOPIC 3
+Adaptive Learning Path Recommender using Reinforcement Learning
+Course: Reasoning and Decision Making under Uncertainty (MAIB DSC 103)
+
+Name: ____________________        Roll No: ____________________
+
+============================================================
+SUBMISSION LINKS  (paste your URLs below)
+============================================================
+
+1) GOOGLE COLAB NOTEBOOK LINK:
+   ____________________________________________________________
+   (Upload RDMU_Topic3_Colab_Notebook.ipynb to https://colab.research.google.com ,
+    run Runtime > Run all, then Share > "Anyone with the link" > Copy link.)
+
+2) LIVE STREAMLIT DASHBOARD LINK:
+   ____________________________________________________________
+   (After deploying on https://share.streamlit.io)
+
+3) GITHUB REPOSITORY LINK:
+   ____________________________________________________________
+
+============================================================
+FILES IN THIS FOLDER
+============================================================
+- RDMU_Topic3_Presentation.pdf      -> 10-slide presentation (opens in any browser)
+- RDMU_Topic3_Presentation.pptx     -> editable PowerPoint (fill Name + Roll No on Slide 1)
+- RDMU_Topic3_Colab_Notebook.ipynb  -> self-contained Colab notebook (runs standalone)
+- SUBMISSION_LINKS.txt              -> this file

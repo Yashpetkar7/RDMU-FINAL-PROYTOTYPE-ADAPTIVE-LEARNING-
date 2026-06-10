@@ -1,0 +1,5 @@
+,total_reward,mastery_rate,learning_efficiency,student_satisfaction,hours_used
+RL (Q-learning),51.335,0.729,0.059,78.767,72.828
+Prerequisite-Only,71.721,0.987,0.06,88.48,74.662
+Greedy-Difficulty,-60.869,0.079,0.012,17.565,73.5
+Random,27.622,0.55,0.051,66.055,72.56
